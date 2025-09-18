@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report</title>
+    <!-- Added Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Added Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<style>
+    /* General Styles */
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        box-sizing: border-box;
+    }
+
+    /* Navigation Styles */
+    .navbar {
+        background-color: #fff;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 70px;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #e74c3c;
+    }
+
+    .logo i {
+        margin-right: 10px;
+        font-size: 1.8rem;
+    }
+
+    .nav-menu {
+        display: flex;
+        list-style: none;
+    }
+
+    .nav-link {
+        text-decoration: none;
+        color: #333;
+        padding: 10px 15px;
+        display: block;
+        transition: color 0.3s;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+        color: #e74c3c;
+    }
+
+    .hamburger {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+    }
+
+    .hamburger span {
+        width: 25px;
+        height: 3px;
+        background-color: #333;
+        margin: 2px 0;
+        transition: 0.3s;
+    }
+
+    h1,
+    h2,
+    h3 {
+        color: #333;
+    }
+
+    p {
+        color: #555;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    /* Feedback Introduction Section */
+    .feedback-intro {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        margin-bottom: 20px;
+    }
+
+    .feedback-intro h2 {
+        margin-top: 0;
+    }
+
+    /* Report Form Section */
+    .report-form {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        margin-bottom: 20px;
+    }
+
+    .report-form form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .report-form label {
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    .report-form input,
+    .report-form select,
+    .report-form textarea {
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        font-size: 16px;
+    }
+
+    .report-form button {
+        margin-top: 20px;
+        padding: 10px;
+        background-color: #28a745;
+        color: white;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .report-form button:hover {
+        background-color: #218838;
+    }
+
+    /* Urgent Help Section */
+    .urgent-help {
+        background-color: #fff3cd;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .urgent-help h2 {
+        margin-top: 0;
+    }
+
+    .contact-methods p {
+        margin: 5px 0;
+    }
+
+</style>
+
+<body>
+    <main id="main">
+        <!-- Navbar (START) -->
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>Delicious Bites</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="home.html" class="nav-link active">Home</a></li>
+                    <li><a href="Meals.html" class="nav-link">Menu</a></li>
+                    <li><a href="reservation.html" class="nav-link">Reservations</a></li>
+                    <li><a href="OrderManagement.html" class="nav-link">Order Online</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="Report.html" class="nav-link">Reports</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+        <h1>Reports</h1>
+        <p>This is the Reports page.</p>
+
+        </div>
+        <main>
+            <section class="feedback-intro">
+                <h2>We Value Your Feedback</h2>
+            </section>
+
+            <section class="report-form">
+                <h2>Report an Issue</h2>
+                <form>
+                    <label for="issue-type">Issue Type:</label>
+                    <select id="issue-type" name="issue-type" required>
+                        <option value="">Please select an issue type</option>
+                        <option value="delivery-delay">Delivery Delay</option>
+                        <option value="food-quality">Food Quality Issue</option>
+                        <option value="missing-items">Missing Items</option>
+                        <option value="rider-behavior">Rider Behavior</option>
+                        <option value="payment-issue">Payment Issue</option>
+                        <option value="hygiene-concern">Hygiene Concern</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="order-number">Order Number (if applicable):</label>
+                    <input type="text" id="order-number" name="order-number">
+
+                    <label for="date-time">Date and Time of Incident:</label>
+                    <input type="datetime-local" id="date-time" name="date-time">
+
+                    <label for="description">Issue Description:</label>
+                    <textarea id="description" name="description" rows="5" required
+                        placeholder="Please provide details about the issue you experienced..."></textarea>
+
+                    <label for="contact-name">Your Name:</label>
+                    <input type="text" id="contact-name" name="contact-name" required>
+
+                    <label for="contact-email">Your Email:</label>
+                    <input type="email" id="contact-email" name="contact-email" required>
+
+                    <label for="contact-phone">Your Phone Number:</label>
+                    <input type="tel" id="contact-phone" name="contact-phone">
+
+                    <label for="preferred-contact">Preferred Contact Method:</label>
+                    <select id="preferred-contact" name="preferred-contact">
+                        <option value="email">Email</option>
+                        <option value="phone">Phone Call</option>
+                        <option value="text">Text Message</option>
+                    </select>
+
+                    <button type="submit">Submit Report</button>
+                </form>
+            </section>
+
+            <section class="urgent-help">
+                <h2>Need Urgent Help?</h2>
+                <p>If your issue requires immediate attention, please contact us directly:</p>
+                <div class="contact-methods">
+                    <p><strong>Phone:</strong> +1 (555) 123-HELP</p>
+                    <p><strong>Email:</strong> urgent@lezzet-isark.com</p>
+                    <p><strong>Hours:</strong> Available 24/7 for urgent matters</p>
+                </div>
+                <p>For non-urgent matters, please allow 24-48 hours for a response to your submitted report.</p>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>Delicious Bites</h3>
+                        <p>Premium dining experience with exceptional service and unforgettable flavors that will
+                            delight
+                            your senses.</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Contact</h3>
+                        <p><i class="fab fa-phone"></i> +1 234 567 8900</p>
+                        <p><i class="fab fa-envelope"></i> info@deliciousbites.com</p>
+                        <p><i class="fab fa-map-marker-alt"></i> 123 Gourmet Street, Food District</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2023 Delicious Bites. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+        </div>
+</body>
+
+</html>
